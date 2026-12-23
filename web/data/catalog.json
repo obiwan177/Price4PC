@@ -61,5 +61,50 @@
     "match": "(?:pcie|pci-e|pci express)\\s*4(?:\\.0)?",
     "min": 100,
     "max": 3000
+  },
+  {
+    "id": "i5-14490f",
+    "name": "Intel Core i5-14490F",
+    "category": "CPU",
+    "query": "i5 14490F CPU",
+    "match": "(?i)(?<![a-z0-9])i5[\\s-]?14490f(?![a-z0-9])",
+    "min": 400,
+    "max": 2500
+  },
+  {
+    "id": "i5-14600kf",
+    "name": "Intel Core i5-14600KF",
+    "category": "CPU",
+    "query": "i5 14600KF CPU",
+    "match": "(?i)(?<![a-z0-9])i5[\\s-]?14600kf?(?![a-z0-9])",
+    "min": 500,
+    "max": 3000
+  },
+  {
+    "id": "rtx5060",
+    "name": "NVIDIA RTX 5060",
+    "category": "GPU",
+    "query": "RTX5060 显卡",
+    "match": "(?i)(?<![a-z0-9])(?:rtx\\s*)?5060(?!\\s*ti)(?![a-z0-9])",
+    "min": 1800,
+    "max": 4500
+  },
+  {
+    "id": "ddr5-32gb",
+    "name": "DDR5 32GB (16G×2) 台式机内存",
+    "category": "RAM",
+    "query": "DDR5 32GB 16G*2 台式机 内存",
+    "match": "(?i)ddr5.*(32gb|32g|16g\\s*[*x×]\\s*2|16gb\\s*[*x×]\\s*2)",
+    "min": 200,
+    "max": 3000
+  },
+  {
+    "id": "nvme-gen4-1tb",
+    "name": "NVMe PCIe 4.0 1TB M.2 SSD",
+    "category": "SSD",
+    "query": "SSD NVMe PCIe4.0 1TB M.2 固态",
+    "match": "(?i)(?:(?:nvme|pcie\\s*4\\.?0).*1tb|1tb.*(?:nvme|pcie\\s*4\\.?0))",
+    "min": 200,
+    "max": 2500
   }
 ]
