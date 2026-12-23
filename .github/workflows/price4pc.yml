@@ -34,8 +34,15 @@ jobs:
         run: |
           python -m unittest discover -s tests -v
           node --check web/app.js
+      - name: Cache Playwright browsers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: ${{ runner.os }}-playwright-${{ hashFiles('requirements*.txt', 'pyproject.toml') }}
+          restore-keys: |
+            ${{ runner.os }}-playwright-    
       - name: Install Chromium
-        run: python -m playwright install --with-deps chromium
+        run: python -m playwright install chromium
       - name: Collect public prices and deal reports
         env:
           PRICE_FEED_URL: ${{ secrets.PRICE_FEED_URL }}
