@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:28:55Z",
+  "updated_at": "2026-12-24T11:39:53Z",
   "offers": [],
   "reference_offers": [],
   "statuses": [
@@ -9,43 +9,43 @@
       "status": "blocked",
       "message": "平台安全验证或访问限制",
       "url": "https://search.jd.com/Search?keyword=Intel%20Ultra%207%20270K%20CPU&enc=utf-8",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
       "platform": "jd",
       "product_id": "7800x3d",
-      "status": "no_matches",
-      "message": "未提取到符合规格的价格；可能为空、动态加载或页面结构变更",
+      "status": "blocked",
+      "message": "平台安全验证或访问限制",
       "url": "https://search.jd.com/Search?keyword=AMD%207800X3D%20CPU&enc=utf-8",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
       "platform": "jd",
       "product_id": "9700x",
-      "status": "blocked",
-      "message": "平台安全验证或访问限制",
+      "status": "no_matches",
+      "message": "未提取到符合规格的价格；可能为空、动态加载或页面结构变更",
       "url": "https://search.jd.com/Search?keyword=AMD%209700X%20CPU&enc=utf-8",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
       "platform": "jd",
       "product_id": "rx9070xt",
-      "status": "no_matches",
-      "message": "未提取到符合规格的价格；可能为空、动态加载或页面结构变更",
+      "status": "blocked",
+      "message": "平台安全验证或访问限制",
       "url": "https://search.jd.com/Search?keyword=RX9070XT%20%E6%98%BE%E5%8D%A1&enc=utf-8",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
       "platform": "jd",
       "product_id": "rtx5070ti",
-      "status": "blocked",
-      "message": "平台安全验证或访问限制",
+      "status": "no_matches",
+      "message": "未提取到符合规格的价格；可能为空、动态加载或页面结构变更",
       "url": "https://search.jd.com/Search?keyword=RTX5070Ti%20%E6%98%BE%E5%8D%A1&enc=utf-8",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -54,25 +54,25 @@
       "status": "blocked",
       "message": "平台安全验证或访问限制",
       "url": "https://search.jd.com/Search?keyword=DDR5%2016GB%20%E5%8D%95%E6%9D%A1%20%E5%8F%B0%E5%BC%8F%E6%9C%BA%20%E5%86%85%E5%AD%98&enc=utf-8",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
       "platform": "jd",
       "product_id": "nvme-gen4-1tb",
-      "status": "blocked",
-      "message": "平台安全验证或访问限制",
+      "status": "no_matches",
+      "message": "未提取到符合规格的价格；可能为空、动态加载或页面结构变更",
       "url": "https://search.jd.com/Search?keyword=SSD%20NVMe%20PCIe4.0%201TB%20M.2%20%E5%9B%BA%E6%80%81&enc=utf-8",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
       "platform": "jd",
       "product_id": "i5-14490f",
-      "status": "no_matches",
-      "message": "未提取到符合规格的价格；可能为空、动态加载或页面结构变更",
+      "status": "blocked",
+      "message": "平台安全验证或访问限制",
       "url": "https://search.jd.com/Search?keyword=i5%2014490F%20CPU&enc=utf-8",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -81,7 +81,7 @@
       "status": "blocked",
       "message": "平台安全验证或访问限制",
       "url": "https://search.jd.com/Search?keyword=i5%2014600KF%20CPU&enc=utf-8",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -90,7 +90,7 @@
       "status": "blocked",
       "message": "平台安全验证或访问限制",
       "url": "https://search.jd.com/Search?keyword=RTX5060%20%E6%98%BE%E5%8D%A1&enc=utf-8",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -99,7 +99,7 @@
       "status": "blocked",
       "message": "平台安全验证或访问限制",
       "url": "https://search.jd.com/Search?keyword=DDR5%2032GB%2016G%2A2%20%E5%8F%B0%E5%BC%8F%E6%9C%BA%20%E5%86%85%E5%AD%98&enc=utf-8",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -108,7 +108,7 @@
       "status": "no_matches",
       "message": "未提取到符合规格的价格；可能为空、动态加载或页面结构变更",
       "url": "https://search.jd.com/Search?keyword=SSD%20NVMe%20PCIe4.0%201TB%20M.2%20%E5%9B%BA%E6%80%81&enc=utf-8",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -117,7 +117,7 @@
       "status": "login_required",
       "message": "需要平台登录才能读取价格",
       "url": "https://s.taobao.com/search?q=Intel%20Ultra%207%20270K%20CPU",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -126,7 +126,7 @@
       "status": "login_required",
       "message": "需要平台登录才能读取价格",
       "url": "https://s.taobao.com/search?q=AMD%207800X3D%20CPU",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -135,7 +135,7 @@
       "status": "login_required",
       "message": "需要平台登录才能读取价格",
       "url": "https://s.taobao.com/search?q=AMD%209700X%20CPU",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -144,7 +144,7 @@
       "status": "login_required",
       "message": "需要平台登录才能读取价格",
       "url": "https://s.taobao.com/search?q=RX9070XT%20%E6%98%BE%E5%8D%A1",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -153,7 +153,7 @@
       "status": "login_required",
       "message": "需要平台登录才能读取价格",
       "url": "https://s.taobao.com/search?q=RTX5070Ti%20%E6%98%BE%E5%8D%A1",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -162,7 +162,7 @@
       "status": "login_required",
       "message": "需要平台登录才能读取价格",
       "url": "https://s.taobao.com/search?q=DDR5%2016GB%20%E5%8D%95%E6%9D%A1%20%E5%8F%B0%E5%BC%8F%E6%9C%BA%20%E5%86%85%E5%AD%98",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -171,7 +171,7 @@
       "status": "login_required",
       "message": "需要平台登录才能读取价格",
       "url": "https://s.taobao.com/search?q=SSD%20NVMe%20PCIe4.0%201TB%20M.2%20%E5%9B%BA%E6%80%81",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -180,7 +180,7 @@
       "status": "login_required",
       "message": "需要平台登录才能读取价格",
       "url": "https://s.taobao.com/search?q=i5%2014490F%20CPU",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -189,7 +189,7 @@
       "status": "login_required",
       "message": "需要平台登录才能读取价格",
       "url": "https://s.taobao.com/search?q=i5%2014600KF%20CPU",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -198,7 +198,7 @@
       "status": "login_required",
       "message": "需要平台登录才能读取价格",
       "url": "https://s.taobao.com/search?q=RTX5060%20%E6%98%BE%E5%8D%A1",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -207,7 +207,7 @@
       "status": "login_required",
       "message": "需要平台登录才能读取价格",
       "url": "https://s.taobao.com/search?q=DDR5%2032GB%2016G%2A2%20%E5%8F%B0%E5%BC%8F%E6%9C%BA%20%E5%86%85%E5%AD%98",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -216,7 +216,7 @@
       "status": "login_required",
       "message": "需要平台登录才能读取价格",
       "url": "https://s.taobao.com/search?q=SSD%20NVMe%20PCIe4.0%201TB%20M.2%20%E5%9B%BA%E6%80%81",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -225,7 +225,7 @@
       "status": "blocked",
       "message": "平台安全验证或访问限制",
       "url": "https://mobile.yangkeduo.com/search_result.html?search_key=Intel%20Ultra%207%20270K%20CPU",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -234,7 +234,7 @@
       "status": "blocked",
       "message": "平台安全验证或访问限制",
       "url": "https://mobile.yangkeduo.com/search_result.html?search_key=AMD%207800X3D%20CPU",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -243,7 +243,7 @@
       "status": "blocked",
       "message": "平台安全验证或访问限制",
       "url": "https://mobile.yangkeduo.com/search_result.html?search_key=AMD%209700X%20CPU",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -252,7 +252,7 @@
       "status": "blocked",
       "message": "平台安全验证或访问限制",
       "url": "https://mobile.yangkeduo.com/search_result.html?search_key=RX9070XT%20%E6%98%BE%E5%8D%A1",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -261,7 +261,7 @@
       "status": "blocked",
       "message": "平台安全验证或访问限制",
       "url": "https://mobile.yangkeduo.com/search_result.html?search_key=RTX5070Ti%20%E6%98%BE%E5%8D%A1",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -270,7 +270,7 @@
       "status": "blocked",
       "message": "平台安全验证或访问限制",
       "url": "https://mobile.yangkeduo.com/search_result.html?search_key=DDR5%2016GB%20%E5%8D%95%E6%9D%A1%20%E5%8F%B0%E5%BC%8F%E6%9C%BA%20%E5%86%85%E5%AD%98",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -279,7 +279,7 @@
       "status": "blocked",
       "message": "平台安全验证或访问限制",
       "url": "https://mobile.yangkeduo.com/search_result.html?search_key=SSD%20NVMe%20PCIe4.0%201TB%20M.2%20%E5%9B%BA%E6%80%81",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -288,7 +288,7 @@
       "status": "blocked",
       "message": "平台安全验证或访问限制",
       "url": "https://mobile.yangkeduo.com/search_result.html?search_key=i5%2014490F%20CPU",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -297,7 +297,7 @@
       "status": "blocked",
       "message": "平台安全验证或访问限制",
       "url": "https://mobile.yangkeduo.com/search_result.html?search_key=i5%2014600KF%20CPU",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -306,7 +306,7 @@
       "status": "blocked",
       "message": "平台安全验证或访问限制",
       "url": "https://mobile.yangkeduo.com/search_result.html?search_key=RTX5060%20%E6%98%BE%E5%8D%A1",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -315,7 +315,7 @@
       "status": "blocked",
       "message": "平台安全验证或访问限制",
       "url": "https://mobile.yangkeduo.com/search_result.html?search_key=DDR5%2032GB%2016G%2A2%20%E5%8F%B0%E5%BC%8F%E6%9C%BA%20%E5%86%85%E5%AD%98",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -324,7 +324,7 @@
       "status": "blocked",
       "message": "平台安全验证或访问限制",
       "url": "https://mobile.yangkeduo.com/search_result.html?search_key=SSD%20NVMe%20PCIe4.0%201TB%20M.2%20%E5%9B%BA%E6%80%81",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -333,7 +333,7 @@
       "status": "blocked",
       "message": "平台返回安全挑战页面（HTTP 202）",
       "url": "https://search.smzdm.com/?c=faxian&s=Intel%20Ultra%207%20270K%20CPU&order=time&v=b",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -342,7 +342,7 @@
       "status": "blocked",
       "message": "平台返回安全挑战页面（HTTP 202）",
       "url": "https://search.smzdm.com/?c=faxian&s=AMD%207800X3D%20CPU&order=time&v=b",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -351,7 +351,7 @@
       "status": "blocked",
       "message": "平台返回安全挑战页面（HTTP 202）",
       "url": "https://search.smzdm.com/?c=faxian&s=AMD%209700X%20CPU&order=time&v=b",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -360,7 +360,7 @@
       "status": "blocked",
       "message": "平台返回安全挑战页面（HTTP 202）",
       "url": "https://search.smzdm.com/?c=faxian&s=RX9070XT%20%E6%98%BE%E5%8D%A1&order=time&v=b",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -369,7 +369,7 @@
       "status": "blocked",
       "message": "平台返回安全挑战页面（HTTP 202）",
       "url": "https://search.smzdm.com/?c=faxian&s=RTX5070Ti%20%E6%98%BE%E5%8D%A1&order=time&v=b",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -378,7 +378,7 @@
       "status": "blocked",
       "message": "平台返回安全挑战页面（HTTP 202）",
       "url": "https://search.smzdm.com/?c=faxian&s=DDR5%2016GB%20%E5%8D%95%E6%9D%A1%20%E5%8F%B0%E5%BC%8F%E6%9C%BA%20%E5%86%85%E5%AD%98&order=time&v=b",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -387,7 +387,7 @@
       "status": "blocked",
       "message": "平台返回安全挑战页面（HTTP 202）",
       "url": "https://search.smzdm.com/?c=faxian&s=SSD%20NVMe%20PCIe4.0%201TB%20M.2%20%E5%9B%BA%E6%80%81&order=time&v=b",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -396,7 +396,7 @@
       "status": "blocked",
       "message": "平台返回安全挑战页面（HTTP 202）",
       "url": "https://search.smzdm.com/?c=faxian&s=i5%2014490F%20CPU&order=time&v=b",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -405,7 +405,7 @@
       "status": "blocked",
       "message": "平台返回安全挑战页面（HTTP 202）",
       "url": "https://search.smzdm.com/?c=faxian&s=i5%2014600KF%20CPU&order=time&v=b",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -414,7 +414,7 @@
       "status": "blocked",
       "message": "平台返回安全挑战页面（HTTP 202）",
       "url": "https://search.smzdm.com/?c=faxian&s=RTX5060%20%E6%98%BE%E5%8D%A1&order=time&v=b",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -423,7 +423,7 @@
       "status": "blocked",
       "message": "平台返回安全挑战页面（HTTP 202）",
       "url": "https://search.smzdm.com/?c=faxian&s=DDR5%2032GB%2016G%2A2%20%E5%8F%B0%E5%BC%8F%E6%9C%BA%20%E5%86%85%E5%AD%98&order=time&v=b",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -432,7 +432,7 @@
       "status": "blocked",
       "message": "平台返回安全挑战页面（HTTP 202）",
       "url": "https://search.smzdm.com/?c=faxian&s=SSD%20NVMe%20PCIe4.0%201TB%20M.2%20%E5%9B%BA%E6%80%81&order=time&v=b",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -440,7 +440,7 @@
       "status": "no_matches",
       "message": "公开页面可读取；发现 0 条匹配报料链接",
       "url": "https://www.smzdm.com/fenlei/cpu/",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -448,7 +448,7 @@
       "status": "no_matches",
       "message": "公开页面可读取；发现 0 条匹配报料链接",
       "url": "https://www.smzdm.com/fenlei/xianka/",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -456,7 +456,7 @@
       "status": "no_matches",
       "message": "公开页面可读取；发现 0 条匹配报料链接",
       "url": "https://www.smzdm.com/fenlei/neicun/",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -464,7 +464,7 @@
       "status": "no_matches",
       "message": "公开页面可读取；发现 0 条匹配报料链接",
       "url": "https://www.smzdm.com/fenlei/yingpan/",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -472,7 +472,7 @@
       "status": "no_matches",
       "message": "公开页面可读取；发现 0 条匹配报料链接",
       "url": "https://www.smzdm.com/fenlei/diannaopeijian/",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -481,7 +481,7 @@
       "status": "no_matches",
       "message": "公开页面可读取；未提取匹配规格的报价",
       "url": "https://www.smzdm.com/p/166456466/",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -490,7 +490,7 @@
       "status": "no_matches",
       "message": "公开页面可读取；未提取匹配规格的报价",
       "url": "https://www.smzdm.com/p/174409504/",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -499,7 +499,7 @@
       "status": "no_matches",
       "message": "公开页面可读取；未提取匹配规格的报价",
       "url": "https://www.smzdm.com/p/182825776/",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -508,7 +508,7 @@
       "status": "no_matches",
       "message": "公开页面可读取；未提取匹配规格的报价",
       "url": "https://www.smzdm.com/p/183190068/",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -517,7 +517,7 @@
       "status": "no_matches",
       "message": "公开页面可读取；未提取匹配规格的报价",
       "url": "https://www.smzdm.com/p/183473620/",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -526,7 +526,7 @@
       "status": "no_matches",
       "message": "公开页面可读取；未提取匹配规格的报价",
       "url": "https://www.smzdm.com/p/183730870/",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -535,7 +535,7 @@
       "status": "no_matches",
       "message": "公开页面可读取；未提取匹配规格的报价",
       "url": "https://www.smzdm.com/p/183731249/",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -543,15 +543,15 @@
       "status": "error",
       "message": "ConnectTimeout：无法读取公开页面；尚未打通自动价格读取",
       "url": "https://s.manmanbuy.com/pc/search/result?keyword=9700X",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
       "platform": "manmanbuy",
-      "status": "blocked",
-      "message": "公开页面返回人机验证，停止读取；尚未打通自动价格读取",
+      "status": "error",
+      "message": "ConnectTimeout：无法读取公开页面；尚未打通自动价格读取",
       "url": "https://zhekou.manmanbuy.com/search/ct106/0/0/0/1",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     },
     {
@@ -559,7 +559,7 @@
       "status": "needs_link",
       "message": "历史价查询需要具体商品链接，可能要求授权；尚未接入自动价格数据",
       "url": "https://www.miaomiaozhe.com/price-history",
-      "checked_at": "2026-12-24T00:28:55Z",
+      "checked_at": "2026-12-24T11:39:53Z",
       "count": 0
     }
   ],
